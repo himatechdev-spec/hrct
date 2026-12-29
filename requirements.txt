@@ -1,0 +1,5 @@
+bleak==3.0.2
+matplotlib==3.11.0
+numpy==2.5.0
+PyQt6==6.11.0
+rich==15.0.0
